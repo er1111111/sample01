@@ -1,0 +1,102 @@
+@charset "UTF-8";
+
+/* カラーの変更はここのカラーコードを変更すると連動するようにしてあります */
+:root {
+    --color-accent: #007AFF;     /* ボタン等アクセントカラー */
+    --color-accent-sub: #D1E9FF; /* 見出し */
+    --color-accent-bg: #F0F7FF;  /* 表の背景色 */
+}
+
+/* --- ボタンのカスタマイズ --- */
+.btn-custom {
+    background-color: #ffffff !important; 
+    color: #333 !important;                
+    transition: all 0.3s ease; 
+}
+
+/* マウスを乗せた時（ホバー） */
+.btn-custom:hover {
+    background-color: var(--color-accent) !important; /* 任意のカラーに */
+    border-color: var(--color-accent) !important;     /* 枠もアクセントカラーに */
+    color: #ffffff !important;                     /* 文字は白に */
+}
+
+/* --- アコーディオンボタンの共通設定 --- */
+.accordion-button-color {
+    background-color: var(--color-accent-sub) !important;
+    color: #333 !important;
+    border: none !important;
+}
+
+/* --- アコーディオンの中の項目 --- */
+.accordion-button-open {
+    background-color: var(--color-accent-bg) !important;
+    font-size: 0.9rem;
+}
+
+/* titleのカラー設定 */
+.title {
+    background-color: var(--color-accent-sub);
+}
+
+/* --- テーブルヘッダーの連動設定 --- */
+.table-header thead th {
+    background-color: var(--color-accent-bg) !important;
+    font-weight: bold;
+}
+
+/* 表のカラーの管理 */
+.table-label-bg {
+    background-color: var(--color-accent-bg) !important;
+}
+
+/* --- ページネーションの連動設定 --- */
+.pagination .page-link {
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    margin-right: 5px;
+    transition: all 0.2s;
+    box-shadow: none !important; 
+}
+
+.pagination .page-link:hover {
+    background-color: var(--color-accent-bg) !important; 
+    color: var(--color-accent) !important;
+    border-color: var(--color-accent) !important;
+}
+
+.page-check {
+    display: none;
+}
+
+.page-check:checked + .page-link {
+    background-color: var(--color-accent) !important;
+    border-color: var(--color-accent) !important;
+    color: #ffffff !important;
+}
+
+/* --- フォーカス時の枠線を消す共通ルール --- */
+button, 
+.btn, 
+.btn-close, 
+.navbar-toggler, 
+.accordion-button, 
+.form-control, 
+.form-select,
+.page-link {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+button:focus, 
+.btn:focus, 
+.btn-close:focus, 
+.navbar-toggler:focus, 
+.accordion-button:focus, 
+.form-control:focus, 
+.form-select:focus,
+.page-link:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}

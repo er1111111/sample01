@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>企業基本情報</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="d-flex flex-column vh-100">
+
+    <nav class="navbar fixed-top bg-white">
+        <div class="container-fluid">
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#fullMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand ms-auto" href="main.html">
+                <img src="img/image 1.png" alt="sample">
+            </a>
+        </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-top vh-100 border-0" tabindex="-1" id="fullMenu" style="background-color: white;">
+        <div class="offcanvas-header px-4 pt-4">
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close" style="width: 30px; height: 30px;"></button>
+        </div>
+
+        <div class="offcanvas-body px-5">
+            <div style="max-width: 1200px;">
+                <div class="accordion accordion-flush row g-0" id="mainMenu">
+                    <div class="col-12">
+                        <div style="max-width: 300px">
+                            <div class="accordion-item border-0 mb-0">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed fw-bold accordion-button-color" type="button" data-bs-toggle="collapse" data-bs-target="#menu1">
+                                        定常業務
+                                    </button>
+                                </h2>
+                                <div id="menu1" class="accordion-collapse collapse" data-bs-parent="#mainMenu">
+                                    <div class="accordion-body p-0 accordion-button-open">
+                                        <ul class="list-group list-group-flush">
+                                            <li class="list-group-item border-0 bg-transparent">
+                                                <a href="#" class="nav-link d-block py-2 px-3">企業一覧</a>
+                                            </li>
+                                            <li class="list-group-item border-0 bg-transparent">
+                                                <a href="#" class="nav-link d-block py-2 px-3">Google収集ページ一覧</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div style="max-width: 300px">
+                            <div class="accordion-item border-0 mb-0">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed fw-bold accordion-button-color" type="button" data-bs-toggle="collapse" data-bs-target="#menu2">
+                                        収集
+                                    </button>
+                                </h2>
+                                <div id="menu2" class="accordion-collapse collapse" data-bs-parent="#mainMenu">
+                                    <div class="accordion-body p-0 accordion-button-open">
+                                        <ul class="list-group list-group-flush">
+                                            <li class="list-group-item border-0 bg-transparent">
+                                                <a href="search.html" class="nav-link d-block py-2 px-3">リアルタイム収集</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="flex-grow-1 container-fluid px-sm-4 px-2" style="margin-top: 100px;">
+        <div class="mx-auto" style="max-width: 1300px;">
+            <div class="p-3">
+                <div class="mb-4">
+                    <div class="p-2 mb-5 fw-bold title">企業基本情報</div>
+                    <div class="row g-0 justify-content-center">
+                        <div class="col-12">
+                            <div class="table-responsive border mb-4">
+                                <table class="table table-bordered border-secondary-subtle mb-0 align-middle small edit-form-table">
+                                    <tbody>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap" style="width: 160px;">Google検索</th>
+                                            <td class="p-2 p-md-3">
+                                                <div class="d-flex flex-column flex-md-row align-items-md-center mb-2">
+                                                    <span class="me-2 mb-1 mb-md-0 text-nowrap" style="width: 50px; font-size: 0.85rem;">企業名</span>
+                                                    <form action="https://www.google.com/search" method="get" target="_blank" class="d-flex flex-grow-1">
+                                                        <input type="text" name="q" class="form-control form-control-sm border-secondary-subtle rounded-start flex-grow-1" style="border-top-right-radius: 0; border-bottom-right-radius: 0;">
+                                                        <button type="submit" class="btn btn-custom btn-sm px-2 text-nowrap d-flex align-items-center border-secondary-subtle border-start-0" style="border-top-left-radius: 0; border-bottom-left-radius: 0;">
+                                                            <i class="bi bi-google me-1"></i> 検索
+                                                        </button>
+                                                    </form>
+                                                </div>
+
+                                                <div class="d-flex flex-column flex-md-row align-items-md-center">
+                                                    <span class="me-2 mb-1 mb-md-0 text-nowrap" style="width: 50px; font-size: 0.85rem;">所在地</span>
+                                                    <form action="https://www.google.com/maps/search/" method="get" target="_blank" class="d-flex flex-grow-1">
+                                                        <input type="text" name="q" class="form-control form-control-sm border-secondary-subtle rounded-start flex-grow-1" style="border-top-right-radius: 0; border-bottom-right-radius: 0;">
+                                                        <button type="submit" class="btn btn-custom btn-sm px-2 text-nowrap d-flex align-items-center border-secondary-subtle border-start-0" style="border-top-left-radius: 0; border-bottom-left-radius: 0;">
+                                                            <i class="bi bi-geo-alt me-1"></i>マップで確認
+                                                        </button>
+                                                    </form>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">ID</th>
+                                            <td><input type="text" class="form-control form-control-sm border-secondary-subtle w-50" style="min-width: 150px;"></td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">登録日</th>
+                                            <td><input type="text" class="form-control form-control-sm border-secondary-subtle w-50" style="min-width: 150px;"></td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">種別</th>
+                                            <td><input type="text" class="form-control form-control-sm border-secondary-subtle w-50" style="min-width: 150px;"></td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">法人番号</th>
+                                            <td><input type="text" class="form-control form-control-sm border-secondary-subtle w-50" style="min-width: 150px;"></td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">カテゴリー</th>
+                                            <td>
+                                                <select class="form-select form-select-sm border-secondary-subtle w-50" style="min-width: 150px;">
+                                                    <option value="" selected disabled>選択してください</option>
+                                                    <option value="A">A</option>
+                                                    <option value="B">B</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">ステータス</th>
+                                            <td>
+                                                <div class="form-check form-check-inline text-nowrap">
+                                                    <input class="form-check-input shadow-none" type="radio" name="status" id="s1" checked>
+                                                    <label class="form-check-label" for="s1">継続中</label>
+                                                </div>
+                                                <div class="form-check form-check-inline text-nowrap">
+                                                    <input class="form-check-input shadow-none" type="radio" name="status" id="s2">
+                                                    <label class="form-check-label" for="s2">停止中</label>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">通知設定</th>
+                                            <td>
+                                                <div class="form-check form-check-inline text-nowrap">
+                                                    <input class="form-check-input shadow-none" type="checkbox" id="c1" checked>
+                                                    <label class="form-check-label" for="c1">メール</label>
+                                                </div>
+                                                <div class="form-check form-check-inline text-nowrap">
+                                                    <input class="form-check-input shadow-none" type="checkbox" id="c2">
+                                                    <label class="form-check-label" for="c2">SMS</label>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">添付ファイル</th>
+                                            <td>
+                                                <div class="input-group input-group-sm w-75" style="min-width: 250px;">
+                                                    <input type="text" class="form-control border-secondary-subtle" readonly placeholder="ファイルを選択してください">
+                                                    <label class="btn btn-custom border-secondary-subtle text-nowrap" style="cursor: pointer; min-width: max-content;">
+                                                        ファイルを選択
+                                                        <input type="file" style="display: none;">
+                                                    </label>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">テキストエリア</th>
+                                            <td class="p-2">
+                                                <textarea class="form-control border-secondary-subtle" rows="4" style="min-width: 250px;"></textarea>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">社名</th>
+                                            <td><input type="text" class="form-control form-control-sm border-secondary-subtle w-75" style="min-width: 250px;"></td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">住所</th>
+                                            <td><input type="text" class="form-control form-control-sm border-secondary-subtle w-75" style="min-width: 250px;"></td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">企業ロゴ</th>
+                                            <td>
+                                                <div class="d-flex align-items-center gap-3 flex-wrap">
+                                                    <div class="input-group input-group-sm" style="max-width: 400px; min-width: 250px;">
+                                                        <input type="text" class="form-control border-secondary-subtle" readonly placeholder="ファイルを選択してください">
+                                                        <label class="btn btn-custom border-secondary-subtle rounded-0 rounded-end-1 text-nowrap" style="cursor: pointer; min-width: max-content;">
+                                                            参照
+                                                            <input type="file" style="display: none;">
+                                                        </label>
+                                                        <button class="btn btn-link btn-sm text-danger text-decoration-none ms-md-3 small text-nowrap" type="button">
+                                                            (削除)
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="table-label-bg text-start text-nowrap">備考</th>
+                                            <td class="p-2">
+                                                <textarea class="form-control border-secondary-subtle" rows="5" style="min-width: 250px;"></textarea>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="d-flex gap-2 mb-5">
+                                <button class="btn btn-custom btn-sm px-4 border-secondary">登録</button>
+                                <button class="btn btn-custom btn-sm px-4 border-secondary">中止</button>
+                            </div>
+
+                            <div class="p-2 mb-3 fw-bold title">このアカウントからの応募</div>
+                            <div class="table-responsive bg-white border border-secondary-subtle shadow-sm mb-3">
+                                <table class="table table-sm table-striped mb-0 small text-center align-middle table-header border-top-0 border-start-0 border-end-0">
+                                    <thead class="table-header border-bottom border-secondary-subtle">
+                                        <tr>
+                                            <th style="width: 15%; min-width: 80px;" class="text-nowrap">ID</th>
+                                            <th style="width: 25%; min-width: 140px;" class="text-nowrap">登録日時</th>
+                                            <th style="width: 20%; min-width: 100px;" class="text-nowrap">ステータス</th>
+                                            <th style="width: 40%; min-width: 200px;" class="text-nowrap">備考</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>-</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td class="text-start px-3"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>-</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td class="text-start px-3"></td>
+                                        </tr>
+                                        <tr>
+                                            <td>-</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td class="text-start px-3"></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <button class="btn btn-custom border-secondary btn-sm px-4 mb-5">登録</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-4 mt-auto">
+        <div class="text-muted small">©2025</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
